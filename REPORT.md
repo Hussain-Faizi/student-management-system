@@ -222,6 +222,27 @@ student-management-system/
 
 ## 6. Screenshots
 
+### Admin dashboard
+
+Live statistics — total students, active students, departments and
+graduated — with students by department and recently added students.
+
+![Admin dashboard](screenshots/dashboard.png)
+
+### Students list
+
+Search by name or roll number, filter by department, and view, edit or
+delete any record from the table.
+
+![Students list with search and department filter](screenshots/students-page.png)
+
+### Add Student form
+
+Validated form — required fields, email format and unique roll number
+are checked in the frontend and again on the Node.js server.
+
+![Add Student form with validation](screenshots/add-student.png)
+
 ### Project code in VS Code
 
 The project opened in Visual Studio Code, showing the folder structure.

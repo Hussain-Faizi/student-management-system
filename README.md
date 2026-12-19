@@ -13,6 +13,12 @@ By **Muhammad Hussain Faizi** — Software Engineering student, Pakistan.
 tech stack, where Node.js is used, architecture, screenshots, API
 reference, testing, and future work.
 
+![Admin dashboard](screenshots/dashboard.png)
+
+![Students list with search and department filter](screenshots/students-page.png)
+
+![Add Student form with validation](screenshots/add-student.png)
+
 ![Project code in VS Code](screenshots/vscode-code.png)
 
 ![Node.js and Express backend running](screenshots/nodejs-backend.png)
